@@ -26,3 +26,12 @@ bitbake cspp-image-minimal
 ```Shell
 bitbake -c populate_sdk cspp-image-minimal
 ```
+
+## Run image
+```Shell
+runqemu qemux86
+```
+
+## Install SDK
+```Shell
+```
