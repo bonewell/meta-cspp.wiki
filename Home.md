@@ -38,7 +38,7 @@ Login: **root**
 
 Password: **root**
 
-In order to shutdown the image and stop virtualizer you have to run:
+In order to shutdown virtual machine you have to run next command on virtual machine:
 ```Shell
 poweroff
 ```
