@@ -27,7 +27,7 @@ bitbake cspp-image-minimal
 bitbake -c populate_sdk cspp-image-minimal
 ```
 
-## Run image
+## Using image
 The image is to run by QEMU virtualizer.
 ```Shell
 runqemu qemux86
@@ -43,7 +43,16 @@ In order to shutdown virtual machine you have to run next command on virtual mac
 poweroff
 ```
 
-## Install SDK
-```Shell
+## Using SDK
 
+In order to install SDK
+```Shell
+./tmp/deploy/sdk/cspp-glibc-x86_64-cspp-image-minimal-i586-toolchain-2.2.sh
 ```
+
+In order to use SDK in current console
+```Shell
+. <path>/<to>/<sdk>/environment-setup-i586-poky-linux
+```
+
+Now you can use tools from SDK and build your projects using current console.
