@@ -28,6 +28,7 @@ bitbake -c populate_sdk cspp-image-minimal
 ```
 
 ## Run image
+The image is to run by QEMU virtualizer.
 ```Shell
 runqemu qemux86
 ```
@@ -36,6 +37,11 @@ The image only contains console interface, in order to login you need to use:
 Login: **root**
 
 Password: **root**
+
+In order to shutdown the image and stop virtualizer you have to run:
+```Shell
+poweroff
+```
 
 ## Install SDK
 ```Shell
