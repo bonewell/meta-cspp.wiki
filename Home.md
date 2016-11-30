@@ -31,7 +31,13 @@ bitbake -c populate_sdk cspp-image-minimal
 ```Shell
 runqemu qemux86
 ```
+The image only contains console interface, in order to login you need to use:
+
+Login: **root**
+
+Password: **root**
 
 ## Install SDK
 ```Shell
+
 ```
