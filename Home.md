@@ -1,4 +1,4 @@
-# Build image and SDK
+# Build and using image and SDK
 
 ## Preparing
 
@@ -15,4 +15,14 @@ Open `conf/bblayers.conf` and add next lines to `BBLAYERS` variable.
 ```
 /home/<you>/meta-openembedded/meta-oe \
 /home/<you>/meta-cspp \
+```
+
+## Build image
+```Shell
+bitbake cspp-image-minimal
+```
+
+## Build SDK
+```Shell
+bitbake -c populate_sdk cspp-image-minimal
 ```
