@@ -10,9 +10,9 @@ git git://github.com/bonewell/meta-cspp.git
 source poky/oe-init-build-env
 ```
 Open `conf/local.conf` and change `DISTRO ?= "poky"` line to `DISTRO ?= "cspp"`
-Open `conf/bblayers.conf` and add 
+
+Open `conf/bblayers.conf` and add next lines to `BBLAYERS` variable.
 ```
 /home/<you>/meta-openembedded/meta-oe \
 /home/<you>/meta-cspp \
 ```
- lines to `BBLAYERS` variable.
