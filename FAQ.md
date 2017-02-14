@@ -1,0 +1,1 @@
+export TEMPLATECONF=/full/path/to/meta-cspp/conf
